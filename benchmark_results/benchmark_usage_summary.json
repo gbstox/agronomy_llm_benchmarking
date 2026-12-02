@@ -2,15 +2,50 @@
   "description": "Actual OpenRouter usage charged during benchmark runs. Aggregate metadata only; questions and answers remain private.",
   "models": [
     {
-      "model_name": "google/gemini-4-argon",
-      "date_tested": "2026-10-16",
-      "overall_score": 94.35,
-      "benchmark_cost_usd": 0.65463,
-      "requests": 575,
-      "prompt_tokens": 295545,
-      "completion_tokens": 6354,
+      "model_name": "openai/gpt-6.2-astra",
+      "date_tested": "2026-12-01",
+      "overall_score": 81.11,
+      "benchmark_cost_usd": 3.272264,
+      "requests": 570,
+      "prompt_tokens": 345059,
+      "completion_tokens": 13247,
       "reasoning_tokens": 0,
-      "total_tokens": 301899,
+      "total_tokens": 358306,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Google"
+      ]
+    },
+    {
+      "model_name": "openai/gpt-6.2-astra-pro",
+      "date_tested": "2026-12-01",
+      "overall_score": 80.11,
+      "benchmark_cost_usd": 12.5985636,
+      "requests": 569,
+      "prompt_tokens": 1732933,
+      "completion_tokens": 39857,
+      "reasoning_tokens": 0,
+      "total_tokens": 1772790,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Azure",
+        "OpenAI"
+      ]
+    },
+    {
+      "model_name": "google/gemini-4-carbon",
+      "date_tested": "2026-12-01",
+      "overall_score": 79.25,
+      "benchmark_cost_usd": 1.69822,
+      "requests": 580,
+      "prompt_tokens": 300830,
+      "completion_tokens": 109656,
+      "reasoning_tokens": 0,
+      "total_tokens": 410486,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
@@ -20,32 +55,32 @@
       ]
     },
     {
-      "model_name": "google/gemini-3.1-pro-preview-customtools",
-      "date_tested": "2026-07-09",
-      "overall_score": 93.88,
-      "benchmark_cost_usd": 2.481222,
-      "requests": 576,
-      "prompt_tokens": 280119,
-      "completion_tokens": 160082,
+      "model_name": "anthropic/claude-fable-5.2",
+      "date_tested": "2026-12-01",
+      "overall_score": 78.97,
+      "benchmark_cost_usd": 4.12132,
+      "requests": 569,
+      "prompt_tokens": 289665,
+      "completion_tokens": 45100,
       "reasoning_tokens": 0,
-      "total_tokens": 440201,
+      "total_tokens": 334765,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
       "providers": [
-        "Google AI Studio"
+        "Anthropic"
       ]
     },
     {
-      "model_name": "google/gemini-3.1-pro-preview",
-      "date_tested": "2026-07-09",
-      "overall_score": 93.88,
-      "benchmark_cost_usd": 2.51226,
-      "requests": 575,
-      "prompt_tokens": 280086,
-      "completion_tokens": 162674,
+      "model_name": "google/gemini-4-neon",
+      "date_tested": "2026-12-01",
+      "overall_score": 78.39,
+      "benchmark_cost_usd": 5.178702,
+      "requests": 586,
+      "prompt_tokens": 306384,
+      "completion_tokens": 283970,
       "reasoning_tokens": 0,
-      "total_tokens": 442760,
+      "total_tokens": 590354,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
@@ -55,44 +90,43 @@
       ]
     },
     {
-      "model_name": "google/gemini-3.8-flash",
-      "date_tested": "2026-09-23",
-      "overall_score": 92.71,
-      "benchmark_cost_usd": 0.744234,
-      "requests": 575,
-      "prompt_tokens": 277022,
-      "completion_tokens": 143058,
+      "model_name": "openai/gpt-6.2-sol-pro",
+      "date_tested": "2026-12-01",
+      "overall_score": 77.96,
+      "benchmark_cost_usd": 3.4530019,
+      "requests": 569,
+      "prompt_tokens": 1730739,
+      "completion_tokens": 35567,
       "reasoning_tokens": 0,
-      "total_tokens": 420080,
+      "total_tokens": 1766306,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
       "providers": [
-        "Google",
-        "Google AI Studio"
+        "Azure"
       ]
     },
     {
-      "model_name": "meta/muse-wonder",
-      "date_tested": "2026-10-16",
-      "overall_score": 92.24,
-      "benchmark_cost_usd": 6.2398504,
-      "requests": 588,
-      "prompt_tokens": 234274,
-      "completion_tokens": 278078,
+      "model_name": "openai/gpt-6.2-sol",
+      "date_tested": "2026-12-01",
+      "overall_score": 77.23,
+      "benchmark_cost_usd": 0.815546,
+      "requests": 569,
+      "prompt_tokens": 343398,
+      "completion_tokens": 12875,
       "reasoning_tokens": 0,
-      "total_tokens": 512352,
+      "total_tokens": 356273,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
       "providers": [
-        "Meta"
+        "Google"
       ]
     },
     {
       "model_name": "openai/gpt-6-astra",
-      "date_tested": "2026-09-23",
-      "overall_score": 92.24,
+      "date_tested": "2026-12-01",
+      "overall_score": 75.65,
       "benchmark_cost_usd": 5.1742175,
       "requests": 575,
       "prompt_tokens": 354014,
@@ -108,79 +142,45 @@
       ]
     },
     {
-      "model_name": "openai/gpt-6-sol",
-      "date_tested": "2026-09-23",
-      "overall_score": 92.24,
-      "benchmark_cost_usd": 1.2841035,
+      "model_name": "google/gemini-4-argon",
+      "date_tested": "2026-12-01",
+      "overall_score": 75.57,
+      "benchmark_cost_usd": 0.65463,
       "requests": 575,
-      "prompt_tokens": 354014,
-      "completion_tokens": 46409,
+      "prompt_tokens": 295545,
+      "completion_tokens": 6354,
       "reasoning_tokens": 0,
-      "total_tokens": 400423,
+      "total_tokens": 301899,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
       "providers": [
-        "Azure",
-        "OpenAI"
+        "Google",
+        "Google AI Studio"
       ]
     },
     {
-      "model_name": "x-ai/grok-4.5",
-      "date_tested": "2026-07-09",
-      "overall_score": 92.24,
-      "benchmark_cost_usd": 2.69217,
+      "model_name": "google/gemini-3.8-flash",
+      "date_tested": "2026-12-01",
+      "overall_score": 75.3,
+      "benchmark_cost_usd": 0.744234,
       "requests": 575,
-      "prompt_tokens": 302508,
-      "completion_tokens": 380787,
+      "prompt_tokens": 277022,
+      "completion_tokens": 143058,
       "reasoning_tokens": 0,
-      "total_tokens": 683295,
+      "total_tokens": 420080,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
       "providers": [
-        "xAI"
-      ]
-    },
-    {
-      "model_name": "meta/muse-spark-open",
-      "date_tested": "2026-10-16",
-      "overall_score": 92.0,
-      "benchmark_cost_usd": 1.9906146,
-      "requests": 592,
-      "prompt_tokens": 305742,
-      "completion_tokens": 402574,
-      "reasoning_tokens": 0,
-      "total_tokens": 708316,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "BaseTen",
-        "Nebius"
-      ]
-    },
-    {
-      "model_name": "moonshotai/kimi-k3",
-      "date_tested": "2026-07-16",
-      "overall_score": 92.0,
-      "benchmark_cost_usd": 5.3259837,
-      "requests": 592,
-      "prompt_tokens": 409895,
-      "completion_tokens": 276312,
-      "reasoning_tokens": 0,
-      "total_tokens": 686207,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Moonshot AI"
+        "Google",
+        "Google AI Studio"
       ]
     },
     {
       "model_name": "openai/gpt-6.1-sol",
-      "date_tested": "2026-10-16",
-      "overall_score": 92.0,
+      "date_tested": "2026-12-01",
+      "overall_score": 74.59,
       "benchmark_cost_usd": 1.0210935,
       "requests": 575,
       "prompt_tokens": 354014,
@@ -195,15 +195,121 @@
       ]
     },
     {
-      "model_name": "openai/gpt-5.5",
-      "date_tested": "2026-07-09",
-      "overall_score": 91.76,
-      "benchmark_cost_usd": 2.85953,
+      "model_name": "google/gemini-3.1-pro-preview-customtools",
+      "date_tested": "2026-12-01",
+      "overall_score": 73.25,
+      "benchmark_cost_usd": 2.481222,
       "requests": 576,
-      "prompt_tokens": 187498,
-      "completion_tokens": 65106,
+      "prompt_tokens": 280119,
+      "completion_tokens": 160082,
       "reasoning_tokens": 0,
-      "total_tokens": 252604,
+      "total_tokens": 440201,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Google AI Studio"
+      ]
+    },
+    {
+      "model_name": "google/gemini-4-hydrogen",
+      "date_tested": "2026-12-01",
+      "overall_score": 73.15,
+      "benchmark_cost_usd": 2.1568365,
+      "requests": 596,
+      "prompt_tokens": 314716,
+      "completion_tokens": 224635,
+      "reasoning_tokens": 0,
+      "total_tokens": 539351,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Google",
+        "Google AI Studio"
+      ]
+    },
+    {
+      "model_name": "google/gemini-3.1-pro-preview",
+      "date_tested": "2026-12-01",
+      "overall_score": 73.12,
+      "benchmark_cost_usd": 2.51226,
+      "requests": 575,
+      "prompt_tokens": 280086,
+      "completion_tokens": 162674,
+      "reasoning_tokens": 0,
+      "total_tokens": 442760,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Google",
+        "Google AI Studio"
+      ]
+    },
+    {
+      "model_name": "google/gemini-3.5-flash",
+      "date_tested": "2026-12-01",
+      "overall_score": 71.56,
+      "benchmark_cost_usd": 1.0259835,
+      "requests": 570,
+      "prompt_tokens": 277429,
+      "completion_tokens": 67760,
+      "reasoning_tokens": 0,
+      "total_tokens": 345189,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Google",
+        "Google AI Studio"
+      ]
+    },
+    {
+      "model_name": "sakana/fugu-max",
+      "date_tested": "2026-12-01",
+      "overall_score": 71.52,
+      "benchmark_cost_usd": 1.68641725,
+      "requests": 575,
+      "prompt_tokens": 602474,
+      "completion_tokens": 105591,
+      "reasoning_tokens": 0,
+      "total_tokens": 708065,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Sakana AI"
+      ]
+    },
+    {
+      "model_name": "google/gemini-3-flash-preview",
+      "date_tested": "2026-12-01",
+      "overall_score": 69.82,
+      "benchmark_cost_usd": 0.139608,
+      "requests": 569,
+      "prompt_tokens": 275802,
+      "completion_tokens": 569,
+      "reasoning_tokens": 0,
+      "total_tokens": 276371,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Google",
+        "Google AI Studio"
+      ]
+    },
+    {
+      "model_name": "openai/gpt-5.6-sol-pro",
+      "date_tested": "2026-12-01",
+      "overall_score": 69.7,
+      "benchmark_cost_usd": 10.280645,
+      "requests": 575,
+      "prompt_tokens": 1564544,
+      "completion_tokens": 118605,
+      "reasoning_tokens": 0,
+      "total_tokens": 1683149,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
@@ -213,9 +319,26 @@
       ]
     },
     {
+      "model_name": "moonshotai/kimi-k3.1-pro",
+      "date_tested": "2026-12-01",
+      "overall_score": 69.07,
+      "benchmark_cost_usd": 2.2821641,
+      "requests": 600,
+      "prompt_tokens": 472110,
+      "completion_tokens": 152257,
+      "reasoning_tokens": 0,
+      "total_tokens": 624367,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "DeepInfra"
+      ]
+    },
+    {
       "model_name": "anthropic/claude-opus-5.5",
-      "date_tested": "2026-09-23",
-      "overall_score": 91.53,
+      "date_tested": "2026-12-01",
+      "overall_score": 67.95,
       "benchmark_cost_usd": 1.855392,
       "requests": 576,
       "prompt_tokens": 292028,
@@ -232,8 +355,8 @@
     },
     {
       "model_name": "x-ai/grok-4.7",
-      "date_tested": "2026-09-23",
-      "overall_score": 91.53,
+      "date_tested": "2026-12-01",
+      "overall_score": 67.92,
       "benchmark_cost_usd": 3.8307072,
       "requests": 579,
       "prompt_tokens": 909210,
@@ -248,44 +371,44 @@
       ]
     },
     {
-      "model_name": "fireworks/ember-1",
-      "date_tested": "2026-10-16",
-      "overall_score": 91.29,
-      "benchmark_cost_usd": 3.4709787,
-      "requests": 577,
-      "prompt_tokens": 435539,
-      "completion_tokens": 144359,
+      "model_name": "meta/muse-spark-open",
+      "date_tested": "2026-12-01",
+      "overall_score": 67.46,
+      "benchmark_cost_usd": 1.9906146,
+      "requests": 592,
+      "prompt_tokens": 305742,
+      "completion_tokens": 402574,
       "reasoning_tokens": 0,
-      "total_tokens": 579898,
+      "total_tokens": 708316,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
       "providers": [
-        "Fireworks"
+        "BaseTen",
+        "Nebius"
       ]
     },
     {
-      "model_name": "openai/gpt-5.6-sol-pro",
-      "date_tested": "2026-07-09",
-      "overall_score": 91.29,
-      "benchmark_cost_usd": 10.280645,
-      "requests": 575,
-      "prompt_tokens": 1564544,
-      "completion_tokens": 118605,
+      "model_name": "anthropic/claude-fable-5.1",
+      "date_tested": "2026-12-01",
+      "overall_score": 67.28,
+      "benchmark_cost_usd": 3.33032,
+      "requests": 579,
+      "prompt_tokens": 292882,
+      "completion_tokens": 8030,
       "reasoning_tokens": 0,
-      "total_tokens": 1683149,
+      "total_tokens": 300912,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
       "providers": [
-        "Azure",
-        "OpenAI"
+        "Anthropic"
       ]
     },
     {
       "model_name": "openai/gpt-5.6-sol",
-      "date_tested": "2026-07-09",
-      "overall_score": 91.29,
+      "date_tested": "2026-12-01",
+      "overall_score": 66.97,
       "benchmark_cost_usd": 2.99938375,
       "requests": 575,
       "prompt_tokens": 354014,
@@ -300,27 +423,9 @@
       ]
     },
     {
-      "model_name": "deepseek/deepseek-v4-flash-0731",
-      "date_tested": "2026-08-01",
-      "overall_score": 91.06,
-      "benchmark_cost_usd": 0.050222368,
-      "requests": 427,
-      "prompt_tokens": 120976,
-      "completion_tokens": 118980,
-      "reasoning_tokens": 0,
-      "total_tokens": 239956,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Novita",
-        "SiliconFlow"
-      ]
-    },
-    {
       "model_name": "google/gemini-3.1-flash-image-preview",
-      "date_tested": "2026-07-09",
-      "overall_score": 90.82,
+      "date_tested": "2026-12-01",
+      "overall_score": 66.92,
       "benchmark_cost_usd": 0.080002,
       "requests": 576,
       "prompt_tokens": 156536,
@@ -336,9 +441,233 @@
       ]
     },
     {
+      "model_name": "meta/muse-wonder",
+      "date_tested": "2026-12-01",
+      "overall_score": 66.55,
+      "benchmark_cost_usd": 6.2398504,
+      "requests": 588,
+      "prompt_tokens": 234274,
+      "completion_tokens": 278078,
+      "reasoning_tokens": 0,
+      "total_tokens": 512352,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Meta"
+      ]
+    },
+    {
+      "model_name": "x-ai/grok-4.6",
+      "date_tested": "2026-12-01",
+      "overall_score": 66.37,
+      "benchmark_cost_usd": 4.49939,
+      "requests": 569,
+      "prompt_tokens": 879235,
+      "completion_tokens": 636276,
+      "reasoning_tokens": 0,
+      "total_tokens": 1515511,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "xAI"
+      ]
+    },
+    {
+      "model_name": "openai/gpt-6.1-terra",
+      "date_tested": "2026-12-01",
+      "overall_score": 66.28,
+      "benchmark_cost_usd": 0.498938,
+      "requests": 569,
+      "prompt_tokens": 343398,
+      "completion_tokens": 31108,
+      "reasoning_tokens": 0,
+      "total_tokens": 374506,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Google"
+      ]
+    },
+    {
+      "model_name": "openai/gpt-6.1-terra-pro",
+      "date_tested": "2026-12-01",
+      "overall_score": 65.47,
+      "benchmark_cost_usd": 1.2089427,
+      "requests": 569,
+      "prompt_tokens": 1634162,
+      "completion_tokens": 82207,
+      "reasoning_tokens": 0,
+      "total_tokens": 1716369,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "OpenAI"
+      ]
+    },
+    {
+      "model_name": "meta/muse-spark-1.3",
+      "date_tested": "2026-12-01",
+      "overall_score": 65.36,
+      "benchmark_cost_usd": 1.1605138,
+      "requests": 578,
+      "prompt_tokens": 165462,
+      "completion_tokens": 240195,
+      "reasoning_tokens": 0,
+      "total_tokens": 405657,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Google",
+        "Meta"
+      ]
+    },
+    {
+      "model_name": "openai/gpt-5.5",
+      "date_tested": "2026-12-01",
+      "overall_score": 65.33,
+      "benchmark_cost_usd": 2.85953,
+      "requests": 576,
+      "prompt_tokens": 187498,
+      "completion_tokens": 65106,
+      "reasoning_tokens": 0,
+      "total_tokens": 252604,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Azure",
+        "OpenAI"
+      ]
+    },
+    {
+      "model_name": "x-ai/grok-4.5",
+      "date_tested": "2026-12-01",
+      "overall_score": 64.14,
+      "benchmark_cost_usd": 2.69217,
+      "requests": 575,
+      "prompt_tokens": 302508,
+      "completion_tokens": 380787,
+      "reasoning_tokens": 0,
+      "total_tokens": 683295,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "xAI"
+      ]
+    },
+    {
+      "model_name": "qwen/qwen4-max",
+      "date_tested": "2026-12-01",
+      "overall_score": 63.5,
+      "benchmark_cost_usd": 0.657014205,
+      "requests": 572,
+      "prompt_tokens": 316815,
+      "completion_tokens": 48650,
+      "reasoning_tokens": 0,
+      "total_tokens": 365465,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Alibaba"
+      ]
+    },
+    {
+      "model_name": "openai/gpt-6-sol",
+      "date_tested": "2026-12-01",
+      "overall_score": 63.4,
+      "benchmark_cost_usd": 1.2841035,
+      "requests": 575,
+      "prompt_tokens": 354014,
+      "completion_tokens": 46409,
+      "reasoning_tokens": 0,
+      "total_tokens": 400423,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Azure",
+        "OpenAI"
+      ]
+    },
+    {
+      "model_name": "anthropic/claude-opus-5",
+      "date_tested": "2026-12-01",
+      "overall_score": 62.93,
+      "benchmark_cost_usd": 1.934235,
+      "requests": 569,
+      "prompt_tokens": 288527,
+      "completion_tokens": 19664,
+      "reasoning_tokens": 0,
+      "total_tokens": 308191,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Anthropic"
+      ]
+    },
+    {
+      "model_name": "fireworks/ember-1",
+      "date_tested": "2026-12-01",
+      "overall_score": 61.99,
+      "benchmark_cost_usd": 3.4709787,
+      "requests": 577,
+      "prompt_tokens": 435539,
+      "completion_tokens": 144359,
+      "reasoning_tokens": 0,
+      "total_tokens": 579898,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Fireworks"
+      ]
+    },
+    {
+      "model_name": "moonshotai/kimi-k3",
+      "date_tested": "2026-12-01",
+      "overall_score": 61.53,
+      "benchmark_cost_usd": 5.3259837,
+      "requests": 592,
+      "prompt_tokens": 409895,
+      "completion_tokens": 276312,
+      "reasoning_tokens": 0,
+      "total_tokens": 686207,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Moonshot AI"
+      ]
+    },
+    {
+      "model_name": "x-ai/grok-4.3",
+      "date_tested": "2026-12-01",
+      "overall_score": 60.95,
+      "benchmark_cost_usd": 0.84998695,
+      "requests": 569,
+      "prompt_tokens": 292805,
+      "completion_tokens": 249879,
+      "reasoning_tokens": 0,
+      "total_tokens": 542684,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "xAI"
+      ]
+    },
+    {
       "model_name": "openai/gpt-5.3-codex",
-      "date_tested": "2026-07-09",
-      "overall_score": 90.82,
+      "date_tested": "2026-12-01",
+      "overall_score": 60.11,
       "benchmark_cost_usd": 1.26051975,
       "requests": 576,
       "prompt_tokens": 220144,
@@ -354,84 +683,85 @@
       ]
     },
     {
-      "model_name": "openai/gpt-5",
-      "date_tested": "2026-07-10",
-      "overall_score": 90.82,
-      "benchmark_cost_usd": 2.2649235,
-      "requests": 604,
-      "prompt_tokens": 181127,
-      "completion_tokens": 206659,
+      "model_name": "google/gemini-3.1-flash-lite-preview",
+      "date_tested": "2026-12-01",
+      "overall_score": 58.97,
+      "benchmark_cost_usd": 0.07089825,
+      "requests": 578,
+      "prompt_tokens": 280119,
+      "completion_tokens": 579,
       "reasoning_tokens": 0,
-      "total_tokens": 387786,
+      "total_tokens": 280698,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
       "providers": [
-        "Azure",
+        "Google AI Studio"
+      ]
+    },
+    {
+      "model_name": "google/gemini-3.1-flash-lite",
+      "date_tested": "2026-12-01",
+      "overall_score": 58.91,
+      "benchmark_cost_usd": 0.07054075,
+      "requests": 569,
+      "prompt_tokens": 278737,
+      "completion_tokens": 571,
+      "reasoning_tokens": 0,
+      "total_tokens": 279308,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Google AI Studio"
+      ]
+    },
+    {
+      "model_name": "thinkingmachines/inkling-2-small",
+      "date_tested": "2026-12-01",
+      "overall_score": 57.99,
+      "benchmark_cost_usd": 0.175423363,
+      "requests": 615,
+      "prompt_tokens": 303976,
+      "completion_tokens": 247313,
+      "reasoning_tokens": 0,
+      "total_tokens": 551289,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "DeepInfra",
+        "Modal",
+        "PrimeIntellect"
+      ]
+    },
+    {
+      "model_name": "openai/o3",
+      "date_tested": "2026-12-01",
+      "overall_score": 57.7,
+      "benchmark_cost_usd": 1.48611,
+      "requests": 589,
+      "prompt_tokens": 177743,
+      "completion_tokens": 141328,
+      "reasoning_tokens": 0,
+      "total_tokens": 319071,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
         "OpenAI"
       ]
     },
     {
-      "model_name": "reflection/beam-1.0-501b-a23b",
-      "date_tested": "2026-10-16",
-      "overall_score": 90.82,
-      "benchmark_cost_usd": 0.17936775,
-      "requests": 428,
-      "prompt_tokens": 108995,
-      "completion_tokens": 152119,
+      "model_name": "qwen/qwen3.8-max-0902",
+      "date_tested": "2026-12-01",
+      "overall_score": 57.33,
+      "benchmark_cost_usd": 3.291636,
+      "requests": 598,
+      "prompt_tokens": 223186,
+      "completion_tokens": 477496,
       "reasoning_tokens": 0,
-      "total_tokens": 261114,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Nebius"
-      ]
-    },
-    {
-      "model_name": "meta/muse-spark-1.2",
-      "date_tested": "2026-08-06",
-      "overall_score": 90.59,
-      "benchmark_cost_usd": 1.46920135,
-      "requests": 572,
-      "prompt_tokens": 217989,
-      "completion_tokens": 298204,
-      "reasoning_tokens": 0,
-      "total_tokens": 516193,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Meta"
-      ]
-    },
-    {
-      "model_name": "openai/gpt-5.3-chat",
-      "date_tested": "2026-07-09",
-      "overall_score": 90.59,
-      "benchmark_cost_usd": 0.90441925,
-      "requests": 575,
-      "prompt_tokens": 219859,
-      "completion_tokens": 37119,
-      "reasoning_tokens": 0,
-      "total_tokens": 256978,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "OpenAI"
-      ]
-    },
-    {
-      "model_name": "qwen/qwen3.5-plus-02-15",
-      "date_tested": "2026-07-09",
-      "overall_score": 90.59,
-      "benchmark_cost_usd": 1.24649902,
-      "requests": 575,
-      "prompt_tokens": 193859,
-      "completion_tokens": 766728,
-      "reasoning_tokens": 0,
-      "total_tokens": 960587,
+      "total_tokens": 700682,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
@@ -440,60 +770,9 @@
       ]
     },
     {
-      "model_name": "tencent/hy4-preview",
-      "date_tested": "2026-09-23",
-      "overall_score": 90.59,
-      "benchmark_cost_usd": 1.716703529,
-      "requests": 425,
-      "prompt_tokens": 90214,
-      "completion_tokens": 664633,
-      "reasoning_tokens": 0,
-      "total_tokens": 754847,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "SiliconFlow"
-      ]
-    },
-    {
-      "model_name": "nvidia/nemotron-3-ultra-550b-a55b",
-      "date_tested": "2026-07-09",
-      "overall_score": 90.35,
-      "benchmark_cost_usd": 0.5916997,
-      "requests": 434,
-      "prompt_tokens": 92209,
-      "completion_tokens": 253048,
-      "reasoning_tokens": 0,
-      "total_tokens": 345257,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "DeepInfra"
-      ]
-    },
-    {
-      "model_name": "nvidia/nemotron-3.5-super-vl",
-      "date_tested": "2026-10-16",
-      "overall_score": 90.35,
-      "benchmark_cost_usd": 0.204029,
-      "requests": 596,
-      "prompt_tokens": 242194,
-      "completion_tokens": 449524,
-      "reasoning_tokens": 0,
-      "total_tokens": 691718,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Crusoe"
-      ]
-    },
-    {
       "model_name": "openai/gpt-5.6-terra-pro",
-      "date_tested": "2026-07-09",
-      "overall_score": 90.35,
+      "date_tested": "2026-12-01",
+      "overall_score": 56.21,
       "benchmark_cost_usd": 6.21450475,
       "requests": 575,
       "prompt_tokens": 2135110,
@@ -509,9 +788,80 @@
       ]
     },
     {
+      "model_name": "openai/gpt-5",
+      "date_tested": "2026-12-01",
+      "overall_score": 56.02,
+      "benchmark_cost_usd": 2.2649235,
+      "requests": 604,
+      "prompt_tokens": 181127,
+      "completion_tokens": 206659,
+      "reasoning_tokens": 0,
+      "total_tokens": 387786,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Azure",
+        "OpenAI"
+      ]
+    },
+    {
+      "model_name": "deepseek/deepseek-v4.1-flash-1017",
+      "date_tested": "2026-12-01",
+      "overall_score": 55.98,
+      "benchmark_cost_usd": 0.205144524,
+      "requests": 586,
+      "prompt_tokens": 181551,
+      "completion_tokens": 88251,
+      "reasoning_tokens": 0,
+      "total_tokens": 269802,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "CoreWeave",
+        "Morph"
+      ]
+    },
+    {
+      "model_name": "x-ai/grok-4.20-multi-agent",
+      "date_tested": "2026-12-01",
+      "overall_score": 55.79,
+      "benchmark_cost_usd": 8.9517778,
+      "requests": 570,
+      "prompt_tokens": 6184418,
+      "completion_tokens": 2140977,
+      "reasoning_tokens": 0,
+      "total_tokens": 8325395,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "xAI"
+      ]
+    },
+    {
+      "model_name": "deepseek/deepseek-v4.1-flash",
+      "date_tested": "2026-12-01",
+      "overall_score": 55.77,
+      "benchmark_cost_usd": 0.332666324,
+      "requests": 580,
+      "prompt_tokens": 178822,
+      "completion_tokens": 306871,
+      "reasoning_tokens": 0,
+      "total_tokens": 485693,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "CoreWeave",
+        "Makora"
+      ]
+    },
+    {
       "model_name": "openai/gpt-5.6-terra",
-      "date_tested": "2026-07-09",
-      "overall_score": 90.35,
+      "date_tested": "2026-12-01",
+      "overall_score": 55.63,
       "benchmark_cost_usd": 1.677096875,
       "requests": 575,
       "prompt_tokens": 354014,
@@ -526,52 +876,50 @@
       ]
     },
     {
-      "model_name": "z-ai/glm-5.3",
-      "date_tested": "2026-09-23",
-      "overall_score": 90.35,
-      "benchmark_cost_usd": 0.3284412,
-      "requests": 426,
-      "prompt_tokens": 90545,
-      "completion_tokens": 38971,
+      "model_name": "anthropic/claude-sonnet-5.5",
+      "date_tested": "2026-12-01",
+      "overall_score": 55.59,
+      "benchmark_cost_usd": 0.893782,
+      "requests": 635,
+      "prompt_tokens": 314536,
+      "completion_tokens": 26471,
       "reasoning_tokens": 0,
-      "total_tokens": 129516,
+      "total_tokens": 341007,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
       "providers": [
-        "AkashML",
-        "BaseTen",
-        "Parasail"
-      ]
-    },
-    {
-      "model_name": "anthropic/claude-haiku-5.5",
-      "date_tested": "2026-10-16",
-      "overall_score": 90.12,
-      "benchmark_cost_usd": 0.0624053,
-      "requests": 576,
-      "prompt_tokens": 291683,
-      "completion_tokens": 66474,
-      "reasoning_tokens": 0,
-      "total_tokens": 358157,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Anthropic",
+        "Claude Platform on AWS",
         "Google"
       ]
     },
     {
-      "model_name": "openai/gpt-5.2-codex",
-      "date_tested": "2026-07-09",
-      "overall_score": 90.12,
-      "benchmark_cost_usd": 0.92624,
-      "requests": 575,
-      "prompt_tokens": 203464,
-      "completion_tokens": 40727,
+      "model_name": "google/gemini-3.5-flash-lite",
+      "date_tested": "2026-12-01",
+      "overall_score": 55.26,
+      "benchmark_cost_usd": 0.0848586,
+      "requests": 570,
+      "prompt_tokens": 276037,
+      "completion_tokens": 819,
       "reasoning_tokens": 0,
-      "total_tokens": 244191,
+      "total_tokens": 276856,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Google AI Studio"
+      ]
+    },
+    {
+      "model_name": "openai/gpt-6-luna-pro",
+      "date_tested": "2026-12-01",
+      "overall_score": 55.05,
+      "benchmark_cost_usd": 0.167218715,
+      "requests": 569,
+      "prompt_tokens": 1721863,
+      "completion_tokens": 147092,
+      "reasoning_tokens": 0,
+      "total_tokens": 1868955,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
@@ -580,15 +928,32 @@
       ]
     },
     {
-      "model_name": "openai/gpt-5.4-pro",
-      "date_tested": "2026-07-10",
-      "overall_score": 90.12,
-      "benchmark_cost_usd": 27.53016,
-      "requests": 601,
-      "prompt_tokens": 162523,
-      "completion_tokens": 143367,
+      "model_name": "anthropic/claude-opus-4.8",
+      "date_tested": "2026-12-01",
+      "overall_score": 54.45,
+      "benchmark_cost_usd": 1.495205,
+      "requests": 576,
+      "prompt_tokens": 290844,
+      "completion_tokens": 1879,
       "reasoning_tokens": 0,
-      "total_tokens": 305890,
+      "total_tokens": 292723,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Anthropic"
+      ]
+    },
+    {
+      "model_name": "openai/gpt-5.6-luna-pro",
+      "date_tested": "2026-12-01",
+      "overall_score": 54.18,
+      "benchmark_cost_usd": 3.014097,
+      "requests": 575,
+      "prompt_tokens": 1590339,
+      "completion_tokens": 240021,
+      "reasoning_tokens": 0,
+      "total_tokens": 1830360,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
@@ -598,9 +963,60 @@
       ]
     },
     {
+      "model_name": "openai/gpt-5.2",
+      "date_tested": "2026-12-01",
+      "overall_score": 53.79,
+      "benchmark_cost_usd": 1.11019685,
+      "requests": 576,
+      "prompt_tokens": 220139,
+      "completion_tokens": 58461,
+      "reasoning_tokens": 0,
+      "total_tokens": 278600,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "OpenAI"
+      ]
+    },
+    {
+      "model_name": "z-ai/glm-5.3-flashx",
+      "date_tested": "2026-12-01",
+      "overall_score": 52.97,
+      "benchmark_cost_usd": 0.21572016,
+      "requests": 575,
+      "prompt_tokens": 285124,
+      "completion_tokens": 98444,
+      "reasoning_tokens": 0,
+      "total_tokens": 383568,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Z.AI"
+      ]
+    },
+    {
+      "model_name": "bytedance-seed/seed-2.0-lite",
+      "date_tested": "2026-12-01",
+      "overall_score": 52.92,
+      "benchmark_cost_usd": 0.18160925,
+      "requests": 575,
+      "prompt_tokens": 330685,
+      "completion_tokens": 49469,
+      "reasoning_tokens": 0,
+      "total_tokens": 380154,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Seed"
+      ]
+    },
+    {
       "model_name": "openai/gpt-6-luna",
-      "date_tested": "2026-09-23",
-      "overall_score": 90.12,
+      "date_tested": "2026-12-01",
+      "overall_score": 52.88,
       "benchmark_cost_usd": 0.071631675,
       "requests": 575,
       "prompt_tokens": 354014,
@@ -615,15 +1031,15 @@
       ]
     },
     {
-      "model_name": "openai/o3",
-      "date_tested": "2026-07-09",
-      "overall_score": 90.12,
-      "benchmark_cost_usd": 1.48611,
-      "requests": 589,
-      "prompt_tokens": 177743,
-      "completion_tokens": 141328,
+      "model_name": "openai/gpt-5.2-codex",
+      "date_tested": "2026-12-01",
+      "overall_score": 52.85,
+      "benchmark_cost_usd": 0.92624,
+      "requests": 575,
+      "prompt_tokens": 203464,
+      "completion_tokens": 40727,
       "reasoning_tokens": 0,
-      "total_tokens": 319071,
+      "total_tokens": 244191,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
@@ -632,9 +1048,112 @@
       ]
     },
     {
+      "model_name": "openai/gpt-5.6-luna",
+      "date_tested": "2026-12-01",
+      "overall_score": 52.63,
+      "benchmark_cost_usd": 0.72424475,
+      "requests": 575,
+      "prompt_tokens": 354014,
+      "completion_tokens": 52373,
+      "reasoning_tokens": 0,
+      "total_tokens": 406387,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "OpenAI"
+      ]
+    },
+    {
+      "model_name": "anthropic/claude-opus-4.5",
+      "date_tested": "2026-12-01",
+      "overall_score": 52.52,
+      "benchmark_cost_usd": 1.0126,
+      "requests": 575,
+      "prompt_tokens": 189904,
+      "completion_tokens": 2616,
+      "reasoning_tokens": 0,
+      "total_tokens": 192520,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Google"
+      ]
+    },
+    {
+      "model_name": "qwen/qwen3.5-plus-02-15",
+      "date_tested": "2026-12-01",
+      "overall_score": 51.79,
+      "benchmark_cost_usd": 1.24649902,
+      "requests": 575,
+      "prompt_tokens": 193859,
+      "completion_tokens": 766728,
+      "reasoning_tokens": 0,
+      "total_tokens": 960587,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Alibaba"
+      ]
+    },
+    {
+      "model_name": "minimax/minimax-m3",
+      "date_tested": "2026-12-01",
+      "overall_score": 51.26,
+      "benchmark_cost_usd": 0.1729404,
+      "requests": 585,
+      "prompt_tokens": 244952,
+      "completion_tokens": 112831,
+      "reasoning_tokens": 0,
+      "total_tokens": 357783,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "DeepInfra"
+      ]
+    },
+    {
+      "model_name": "openai/gpt-5.4",
+      "date_tested": "2026-12-01",
+      "overall_score": 50.97,
+      "benchmark_cost_usd": 0.43805,
+      "requests": 575,
+      "prompt_tokens": 157970,
+      "completion_tokens": 2875,
+      "reasoning_tokens": 0,
+      "total_tokens": 160845,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Azure",
+        "OpenAI"
+      ]
+    },
+    {
+      "model_name": "thinkingmachines/inkling",
+      "date_tested": "2026-12-01",
+      "overall_score": 50.57,
+      "benchmark_cost_usd": 0.74175147,
+      "requests": 576,
+      "prompt_tokens": 282700,
+      "completion_tokens": 117071,
+      "reasoning_tokens": 0,
+      "total_tokens": 399771,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Together"
+      ]
+    },
+    {
       "model_name": "z-ai/glm-5.3-flash",
-      "date_tested": "2026-09-23",
-      "overall_score": 90.12,
+      "date_tested": "2026-12-01",
+      "overall_score": 50.28,
       "benchmark_cost_usd": 0.13302998,
       "requests": 581,
       "prompt_tokens": 288426,
@@ -651,50 +1170,32 @@
       ]
     },
     {
-      "model_name": "anthropic/claude-opus-4.8",
-      "date_tested": "2026-07-09",
-      "overall_score": 89.65,
-      "benchmark_cost_usd": 1.495205,
-      "requests": 576,
-      "prompt_tokens": 290844,
-      "completion_tokens": 1879,
+      "model_name": "qwen/qwen3.7-plus",
+      "date_tested": "2026-12-01",
+      "overall_score": 50.12,
+      "benchmark_cost_usd": 0.360825024,
+      "requests": 575,
+      "prompt_tokens": 193859,
+      "completion_tokens": 233865,
       "reasoning_tokens": 0,
-      "total_tokens": 292723,
+      "total_tokens": 427724,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
       "providers": [
-        "Anthropic"
+        "Alibaba"
       ]
     },
     {
-      "model_name": "deepseek/deepseek-v4-flash-0731-max",
-      "date_tested": "2026-08-01",
-      "overall_score": 89.65,
-      "benchmark_cost_usd": 0.058485532,
-      "requests": 426,
-      "prompt_tokens": 124091,
-      "completion_tokens": 152361,
+      "model_name": "openai/gpt-5.4-image-2",
+      "date_tested": "2026-12-01",
+      "overall_score": 49.29,
+      "benchmark_cost_usd": 3.193101,
+      "requests": 569,
+      "prompt_tokens": 393747,
+      "completion_tokens": 2875,
       "reasoning_tokens": 0,
-      "total_tokens": 276452,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Novita",
-        "SiliconFlow"
-      ]
-    },
-    {
-      "model_name": "openai/gpt-5.2",
-      "date_tested": "2026-07-09",
-      "overall_score": 89.65,
-      "benchmark_cost_usd": 1.11019685,
-      "requests": 576,
-      "prompt_tokens": 220139,
-      "completion_tokens": 58461,
-      "reasoning_tokens": 0,
-      "total_tokens": 278600,
+      "total_tokens": 396622,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
@@ -703,15 +1204,33 @@
       ]
     },
     {
-      "model_name": "openai/gpt-5.6-luna-pro",
-      "date_tested": "2026-07-09",
-      "overall_score": 89.65,
-      "benchmark_cost_usd": 3.014097,
+      "model_name": "anthropic/claude-sonnet-5",
+      "date_tested": "2026-12-01",
+      "overall_score": 48.23,
+      "benchmark_cost_usd": 0.626926,
       "requests": 575,
-      "prompt_tokens": 1590339,
-      "completion_tokens": 240021,
+      "prompt_tokens": 290569,
+      "completion_tokens": 4702,
       "reasoning_tokens": 0,
-      "total_tokens": 1830360,
+      "total_tokens": 295271,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Azure",
+        "Google"
+      ]
+    },
+    {
+      "model_name": "openai/gpt-4o",
+      "date_tested": "2026-12-01",
+      "overall_score": 48.09,
+      "benchmark_cost_usd": 0.4541875,
+      "requests": 575,
+      "prompt_tokens": 177811,
+      "completion_tokens": 966,
+      "reasoning_tokens": 0,
+      "total_tokens": 178777,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
@@ -721,9 +1240,537 @@
       ]
     },
     {
+      "model_name": "anthropic/claude-haiku-5.5",
+      "date_tested": "2026-12-01",
+      "overall_score": 47.58,
+      "benchmark_cost_usd": 0.0624053,
+      "requests": 576,
+      "prompt_tokens": 291683,
+      "completion_tokens": 66474,
+      "reasoning_tokens": 0,
+      "total_tokens": 358157,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Anthropic",
+        "Google"
+      ]
+    },
+    {
+      "model_name": "qwen/qwen3.8-flash",
+      "date_tested": "2026-12-01",
+      "overall_score": 47.48,
+      "benchmark_cost_usd": 0.148490664,
+      "requests": 591,
+      "prompt_tokens": 222709,
+      "completion_tokens": 246247,
+      "reasoning_tokens": 0,
+      "total_tokens": 468956,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Alibaba"
+      ]
+    },
+    {
+      "model_name": "bytedance-seed/seed-2.0-mini",
+      "date_tested": "2026-12-01",
+      "overall_score": 46.66,
+      "benchmark_cost_usd": 0.1069209,
+      "requests": 575,
+      "prompt_tokens": 330685,
+      "completion_tokens": 184631,
+      "reasoning_tokens": 0,
+      "total_tokens": 515316,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Seed"
+      ]
+    },
+    {
+      "model_name": "stepfun/step-3.7-flash",
+      "date_tested": "2026-12-01",
+      "overall_score": 45.87,
+      "benchmark_cost_usd": 0.90100974,
+      "requests": 611,
+      "prompt_tokens": 219143,
+      "completion_tokens": 746390,
+      "reasoning_tokens": 0,
+      "total_tokens": 965533,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Novita",
+        "StepFun"
+      ]
+    },
+    {
+      "model_name": "nvidia/nemotron-3.5-super-vl",
+      "date_tested": "2026-12-01",
+      "overall_score": 45.56,
+      "benchmark_cost_usd": 0.204029,
+      "requests": 596,
+      "prompt_tokens": 242194,
+      "completion_tokens": 449524,
+      "reasoning_tokens": 0,
+      "total_tokens": 691718,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Crusoe"
+      ]
+    },
+    {
+      "model_name": "meta/muse-glimmer-30b",
+      "date_tested": "2026-12-01",
+      "overall_score": 45.37,
+      "benchmark_cost_usd": 0.24899042,
+      "requests": 569,
+      "prompt_tokens": 230947,
+      "completion_tokens": 149783,
+      "reasoning_tokens": 0,
+      "total_tokens": 380730,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "DeepInfra",
+        "ModelRun"
+      ]
+    },
+    {
+      "model_name": "stepfun/step-5-preview",
+      "date_tested": "2026-12-01",
+      "overall_score": 44.33,
+      "benchmark_cost_usd": 0.8854707,
+      "requests": 625,
+      "prompt_tokens": 225264,
+      "completion_tokens": 244521,
+      "reasoning_tokens": 0,
+      "total_tokens": 469785,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Featherless"
+      ]
+    },
+    {
+      "model_name": "x-ai/grok-4.20",
+      "date_tested": "2026-12-01",
+      "overall_score": 42.94,
+      "benchmark_cost_usd": 0.21231415,
+      "requests": 569,
+      "prompt_tokens": 287953,
+      "completion_tokens": 569,
+      "reasoning_tokens": 0,
+      "total_tokens": 288522,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "xAI"
+      ]
+    },
+    {
+      "model_name": "qwen/qwen3.5-122b-a10b",
+      "date_tested": "2026-12-01",
+      "overall_score": 41.39,
+      "benchmark_cost_usd": 1.95879,
+      "requests": 575,
+      "prompt_tokens": 194159,
+      "completion_tokens": 587852,
+      "reasoning_tokens": 0,
+      "total_tokens": 782011,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Novita"
+      ]
+    },
+    {
+      "model_name": "xiaomi/mimo-v2.6-pro",
+      "date_tested": "2026-12-01",
+      "overall_score": 41.36,
+      "benchmark_cost_usd": 0.262486608,
+      "requests": 611,
+      "prompt_tokens": 226372,
+      "completion_tokens": 198678,
+      "reasoning_tokens": 0,
+      "total_tokens": 425050,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "DeepInfra",
+        "Xiaomi"
+      ]
+    },
+    {
+      "model_name": "thinkingmachines/inkling-small",
+      "date_tested": "2026-12-01",
+      "overall_score": 41.34,
+      "benchmark_cost_usd": 0.285389284,
+      "requests": 576,
+      "prompt_tokens": 270321,
+      "completion_tokens": 102939,
+      "reasoning_tokens": 0,
+      "total_tokens": 373260,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "DeepInfra"
+      ]
+    },
+    {
+      "model_name": "inclusionai/ling-3.0-flash-vl",
+      "date_tested": "2026-12-01",
+      "overall_score": 41.21,
+      "benchmark_cost_usd": 0.0102717242,
+      "requests": 571,
+      "prompt_tokens": 219654,
+      "completion_tokens": 89749,
+      "reasoning_tokens": 0,
+      "total_tokens": 309403,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "DeepInfra",
+        "Novita"
+      ]
+    },
+    {
+      "model_name": "openai/gpt-5-mini",
+      "date_tested": "2026-12-01",
+      "overall_score": 41.05,
+      "benchmark_cost_usd": 0.3836105,
+      "requests": 591,
+      "prompt_tokens": 166274,
+      "completion_tokens": 171021,
+      "reasoning_tokens": 0,
+      "total_tokens": 337295,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Azure",
+        "OpenAI"
+      ]
+    },
+    {
+      "model_name": "minimax/minimax-m3.1-flash",
+      "date_tested": "2026-12-01",
+      "overall_score": 39.45,
+      "benchmark_cost_usd": 0.12344682,
+      "requests": 600,
+      "prompt_tokens": 347538,
+      "completion_tokens": 154025,
+      "reasoning_tokens": 0,
+      "total_tokens": 501563,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Parasail"
+      ]
+    },
+    {
+      "model_name": "meta-llama/llama-4-maverick",
+      "date_tested": "2026-12-01",
+      "overall_score": 38.85,
+      "benchmark_cost_usd": 0.06238335,
+      "requests": 575,
+      "prompt_tokens": 212461,
+      "completion_tokens": 1489,
+      "reasoning_tokens": 0,
+      "total_tokens": 213950,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "DeepInfra",
+        "Parasail"
+      ]
+    },
+    {
+      "model_name": "qwen/qwen3.6-35b-a3b",
+      "date_tested": "2026-12-01",
+      "overall_score": 38.6,
+      "benchmark_cost_usd": 0.66296688,
+      "requests": 593,
+      "prompt_tokens": 199341,
+      "completion_tokens": 492591,
+      "reasoning_tokens": 0,
+      "total_tokens": 691932,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "AtlasCloud",
+        "CoreWeave",
+        "Parasail",
+        "PrimeIntellect"
+      ]
+    },
+    {
+      "model_name": "openai/gpt-5.4-mini",
+      "date_tested": "2026-12-01",
+      "overall_score": 38.57,
+      "benchmark_cost_usd": 0.16589025,
+      "requests": 569,
+      "prompt_tokens": 199149,
+      "completion_tokens": 3673,
+      "reasoning_tokens": 0,
+      "total_tokens": 202822,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Azure",
+        "OpenAI"
+      ]
+    },
+    {
+      "model_name": "mistralai/mistral-large-4-0",
+      "date_tested": "2026-12-01",
+      "overall_score": 37.98,
+      "benchmark_cost_usd": 1.92647739,
+      "requests": 602,
+      "prompt_tokens": 208141,
+      "completion_tokens": 854039,
+      "reasoning_tokens": 0,
+      "total_tokens": 1062180,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Mistral"
+      ]
+    },
+    {
+      "model_name": "qwen/qwen3.5-flash-02-23",
+      "date_tested": "2026-12-01",
+      "overall_score": 37.91,
+      "benchmark_cost_usd": 0.284912355,
+      "requests": 577,
+      "prompt_tokens": 194335,
+      "completion_tokens": 1047233,
+      "reasoning_tokens": 0,
+      "total_tokens": 1241568,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Alibaba"
+      ]
+    },
+    {
+      "model_name": "qwen/qwen3.5-27b",
+      "date_tested": "2026-12-01",
+      "overall_score": 37.44,
+      "benchmark_cost_usd": 1.5773838,
+      "requests": 577,
+      "prompt_tokens": 192874,
+      "completion_tokens": 633134,
+      "reasoning_tokens": 0,
+      "total_tokens": 826008,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Novita"
+      ]
+    },
+    {
+      "model_name": "perceptron/perceptron-mk1",
+      "date_tested": "2026-12-01",
+      "overall_score": 35.44,
+      "benchmark_cost_usd": 0.0498138,
+      "requests": 569,
+      "prompt_tokens": 303642,
+      "completion_tokens": 2845,
+      "reasoning_tokens": 0,
+      "total_tokens": 306487,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Perceptron"
+      ]
+    },
+    {
+      "model_name": "anthropic/claude-fable-5",
+      "date_tested": "2026-12-01",
+      "overall_score": 35.17,
+      "benchmark_cost_usd": 1.74107,
+      "requests": 419,
+      "prompt_tokens": 125767,
+      "completion_tokens": 9668,
+      "reasoning_tokens": 0,
+      "total_tokens": 135435,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Claude Platform on AWS"
+      ]
+    },
+    {
+      "model_name": "thinkingmachines/inkling-2-mini",
+      "date_tested": "2026-12-01",
+      "overall_score": 34.61,
+      "benchmark_cost_usd": 0.210262725,
+      "requests": 669,
+      "prompt_tokens": 317955,
+      "completion_tokens": 449232,
+      "reasoning_tokens": 0,
+      "total_tokens": 767187,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "DeepInfra",
+        "PrimeIntellect"
+      ]
+    },
+    {
+      "model_name": "google/gemma-4-26b-a4b-it",
+      "date_tested": "2026-12-01",
+      "overall_score": 34.17,
+      "benchmark_cost_usd": 0.02191409,
+      "requests": 570,
+      "prompt_tokens": 166643,
+      "completion_tokens": 1342,
+      "reasoning_tokens": 0,
+      "total_tokens": 167985,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "CoreWeave",
+        "Parasail"
+      ]
+    },
+    {
+      "model_name": "nvidia/nemotron-3-ultra-550b-a55b",
+      "date_tested": "2026-12-01",
+      "overall_score": 33.6,
+      "benchmark_cost_usd": 0.5916997,
+      "requests": 434,
+      "prompt_tokens": 92209,
+      "completion_tokens": 253048,
+      "reasoning_tokens": 0,
+      "total_tokens": 345257,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "DeepInfra"
+      ]
+    },
+    {
+      "model_name": "google/gemma-4-31b-it",
+      "date_tested": "2026-12-01",
+      "overall_score": 33.49,
+      "benchmark_cost_usd": 0.02292072,
+      "requests": 569,
+      "prompt_tokens": 160468,
+      "completion_tokens": 1138,
+      "reasoning_tokens": 0,
+      "total_tokens": 161606,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Crusoe",
+        "Novita"
+      ]
+    },
+    {
+      "model_name": "xiaomi/mimo-v2.6-flash",
+      "date_tested": "2026-12-01",
+      "overall_score": 33.09,
+      "benchmark_cost_usd": 0.072272564,
+      "requests": 622,
+      "prompt_tokens": 222459,
+      "completion_tokens": 168290,
+      "reasoning_tokens": 0,
+      "total_tokens": 390749,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "DeepInfra",
+        "Xiaomi"
+      ]
+    },
+    {
+      "model_name": "openai/gpt-4o-mini",
+      "date_tested": "2026-12-01",
+      "overall_score": 31.34,
+      "benchmark_cost_usd": 0.29993145,
+      "requests": 575,
+      "prompt_tokens": 1997243,
+      "completion_tokens": 575,
+      "reasoning_tokens": 0,
+      "total_tokens": 1997818,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "OpenAI"
+      ]
+    },
+    {
+      "model_name": "deepseek/deepseek-v4-pro-0813",
+      "date_tested": "2026-12-01",
+      "overall_score": 31.29,
+      "benchmark_cost_usd": 0.698564828,
+      "requests": 431,
+      "prompt_tokens": 118248,
+      "completion_tokens": 83250,
+      "reasoning_tokens": 0,
+      "total_tokens": 201498,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "CoreWeave",
+        "Nebius",
+        "Parasail"
+      ]
+    },
+    {
+      "model_name": "z-ai/glm-5.1",
+      "date_tested": "2026-12-01",
+      "overall_score": 30.54,
+      "benchmark_cost_usd": 0.4092621859,
+      "requests": 429,
+      "prompt_tokens": 89909,
+      "completion_tokens": 115522,
+      "reasoning_tokens": 0,
+      "total_tokens": 205431,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Alibaba",
+        "Baidu"
+      ]
+    },
+    {
       "model_name": "z-ai/glm-5.2",
-      "date_tested": "2026-07-10",
-      "overall_score": 89.65,
+      "date_tested": "2026-12-01",
+      "overall_score": 29.6,
       "benchmark_cost_usd": 0.6019324309,
       "requests": 438,
       "prompt_tokens": 92081,
@@ -741,9 +1788,60 @@
       ]
     },
     {
+      "model_name": "google/gemma-3-27b-it",
+      "date_tested": "2026-12-01",
+      "overall_score": 29.57,
+      "benchmark_cost_usd": 0.019558192,
+      "requests": 575,
+      "prompt_tokens": 162168,
+      "completion_tokens": 1301,
+      "reasoning_tokens": 0,
+      "total_tokens": 163469,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Novita"
+      ]
+    },
+    {
+      "model_name": "z-ai/glm-5-turbo",
+      "date_tested": "2026-12-01",
+      "overall_score": 28.8,
+      "benchmark_cost_usd": 0.73389224,
+      "requests": 448,
+      "prompt_tokens": 90076,
+      "completion_tokens": 159644,
+      "reasoning_tokens": 0,
+      "total_tokens": 249720,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "AtlasCloud"
+      ]
+    },
+    {
+      "model_name": "mistralai/mistral-medium-3-5",
+      "date_tested": "2026-12-01",
+      "overall_score": 28.79,
+      "benchmark_cost_usd": 0.30930885,
+      "requests": 569,
+      "prompt_tokens": 199236,
+      "completion_tokens": 1138,
+      "reasoning_tokens": 0,
+      "total_tokens": 200374,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Mistral"
+      ]
+    },
+    {
       "model_name": "z-ai/glm-5",
-      "date_tested": "2026-07-10",
-      "overall_score": 89.65,
+      "date_tested": "2026-12-01",
+      "overall_score": 28.7,
       "benchmark_cost_usd": 0.33319231,
       "requests": 447,
       "prompt_tokens": 93524,
@@ -761,119 +1859,15 @@
       ]
     },
     {
-      "model_name": "z-ai/glm-5-turbo",
-      "date_tested": "2026-07-10",
-      "overall_score": 89.41,
-      "benchmark_cost_usd": 0.73389224,
-      "requests": 448,
-      "prompt_tokens": 90076,
-      "completion_tokens": 159644,
-      "reasoning_tokens": 0,
-      "total_tokens": 249720,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "AtlasCloud"
-      ]
-    },
-    {
-      "model_name": "z-ai/glm-5.3-flashx",
-      "date_tested": "2026-09-23",
-      "overall_score": 89.41,
-      "benchmark_cost_usd": 0.21572016,
+      "model_name": "meta-llama/llama-4-scout",
+      "date_tested": "2026-12-01",
+      "overall_score": 28.47,
+      "benchmark_cost_usd": 0.0389439,
       "requests": 575,
-      "prompt_tokens": 285124,
-      "completion_tokens": 98444,
+      "prompt_tokens": 212461,
+      "completion_tokens": 1188,
       "reasoning_tokens": 0,
-      "total_tokens": 383568,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Z.AI"
-      ]
-    },
-    {
-      "model_name": "anthropic/claude-opus-4.1",
-      "date_tested": "2026-07-09",
-      "overall_score": 89.18,
-      "benchmark_cost_usd": 3.08445,
-      "requests": 578,
-      "prompt_tokens": 190805,
-      "completion_tokens": 2965,
-      "reasoning_tokens": 0,
-      "total_tokens": 193770,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Amazon Bedrock",
-        "Anthropic"
-      ]
-    },
-    {
-      "model_name": "deepseek/deepseek-v4.1-flash",
-      "date_tested": "2026-09-23",
-      "overall_score": 89.18,
-      "benchmark_cost_usd": 0.332666324,
-      "requests": 580,
-      "prompt_tokens": 178822,
-      "completion_tokens": 306871,
-      "reasoning_tokens": 0,
-      "total_tokens": 485693,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "CoreWeave",
-        "Makora"
-      ]
-    },
-    {
-      "model_name": "moonshotai/kimi-k2.5",
-      "date_tested": "2026-07-09",
-      "overall_score": 89.18,
-      "benchmark_cost_usd": 1.36056042,
-      "requests": 576,
-      "prompt_tokens": 231678,
-      "completion_tokens": 459043,
-      "reasoning_tokens": 0,
-      "total_tokens": 690721,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "StreamLake"
-      ]
-    },
-    {
-      "model_name": "qwen/qwen3.8-flash",
-      "date_tested": "2026-09-23",
-      "overall_score": 89.18,
-      "benchmark_cost_usd": 0.148490664,
-      "requests": 591,
-      "prompt_tokens": 222709,
-      "completion_tokens": 246247,
-      "reasoning_tokens": 0,
-      "total_tokens": 468956,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Alibaba"
-      ]
-    },
-    {
-      "model_name": "qwen/qwen3.5-27b",
-      "date_tested": "2026-07-10",
-      "overall_score": 88.94,
-      "benchmark_cost_usd": 1.5773838,
-      "requests": 577,
-      "prompt_tokens": 192874,
-      "completion_tokens": 633134,
-      "reasoning_tokens": 0,
-      "total_tokens": 826008,
+      "total_tokens": 213649,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
@@ -882,84 +1876,52 @@
       ]
     },
     {
-      "model_name": "xiaomi/mimo-v2.6-pro",
-      "date_tested": "2026-09-23",
-      "overall_score": 88.94,
-      "benchmark_cost_usd": 0.262486608,
-      "requests": 611,
-      "prompt_tokens": 226372,
-      "completion_tokens": 198678,
+      "model_name": "deepseek/deepseek-v4-flash",
+      "date_tested": "2026-12-01",
+      "overall_score": 27.62,
+      "benchmark_cost_usd": 0.0123208868,
+      "requests": 430,
+      "prompt_tokens": 86956,
+      "completion_tokens": 93218,
       "reasoning_tokens": 0,
-      "total_tokens": 425050,
+      "total_tokens": 180174,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
       "providers": [
-        "DeepInfra",
-        "Xiaomi"
+        "Baidu",
+        "GMICloud",
+        "Parasail"
       ]
     },
     {
-      "model_name": "anthropic/claude-opus-4",
-      "date_tested": "2026-07-09",
-      "overall_score": 88.71,
-      "benchmark_cost_usd": 3.04038,
-      "requests": 576,
-      "prompt_tokens": 190121,
-      "completion_tokens": 2561,
+      "model_name": "deepseek/deepseek-v4-pro",
+      "date_tested": "2026-12-01",
+      "overall_score": 27.61,
+      "benchmark_cost_usd": 0.1991693076,
+      "requests": 432,
+      "prompt_tokens": 88201,
+      "completion_tokens": 87200,
       "reasoning_tokens": 0,
-      "total_tokens": 192682,
+      "total_tokens": 175401,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
       "providers": [
-        "Google"
+        "Baidu",
+        "Novita"
       ]
     },
     {
-      "model_name": "google/gemini-2.5-pro",
-      "date_tested": "2026-07-09",
-      "overall_score": 88.71,
-      "benchmark_cost_usd": 5.43676875,
-      "requests": 577,
-      "prompt_tokens": 240982,
-      "completion_tokens": 515092,
+      "model_name": "qwen/qwen3.7-max",
+      "date_tested": "2026-12-01",
+      "overall_score": 27.47,
+      "benchmark_cost_usd": 0.729082175,
+      "requests": 424,
+      "prompt_tokens": 94093,
+      "completion_tokens": 133400,
       "reasoning_tokens": 0,
-      "total_tokens": 756074,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Google"
-      ]
-    },
-    {
-      "model_name": "minimax/minimax-m3",
-      "date_tested": "2026-07-10",
-      "overall_score": 88.71,
-      "benchmark_cost_usd": 0.1729404,
-      "requests": 585,
-      "prompt_tokens": 244952,
-      "completion_tokens": 112831,
-      "reasoning_tokens": 0,
-      "total_tokens": 357783,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "DeepInfra"
-      ]
-    },
-    {
-      "model_name": "qwen/qwen3.7-plus",
-      "date_tested": "2026-07-09",
-      "overall_score": 88.71,
-      "benchmark_cost_usd": 0.360825024,
-      "requests": 575,
-      "prompt_tokens": 193859,
-      "completion_tokens": 233865,
-      "reasoning_tokens": 0,
-      "total_tokens": 427724,
+      "total_tokens": 227493,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
@@ -968,32 +1930,137 @@
       ]
     },
     {
-      "model_name": "thinkingmachines/inkling",
-      "date_tested": "2026-07-17",
-      "overall_score": 88.47,
-      "benchmark_cost_usd": 0.74175147,
-      "requests": 576,
-      "prompt_tokens": 282700,
-      "completion_tokens": 117071,
+      "model_name": "reflection/beam-1.0-501b-a23b",
+      "date_tested": "2026-12-01",
+      "overall_score": 26.46,
+      "benchmark_cost_usd": 0.17936775,
+      "requests": 428,
+      "prompt_tokens": 108995,
+      "completion_tokens": 152119,
       "reasoning_tokens": 0,
-      "total_tokens": 399771,
+      "total_tokens": 261114,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
       "providers": [
-        "Together"
+        "Nebius"
       ]
     },
     {
-      "model_name": "mistralai/mistral-large-4-0",
-      "date_tested": "2026-10-16",
-      "overall_score": 88.24,
-      "benchmark_cost_usd": 1.92647739,
-      "requests": 602,
-      "prompt_tokens": 208141,
-      "completion_tokens": 854039,
+      "model_name": "tencent/hy4-preview",
+      "date_tested": "2026-12-01",
+      "overall_score": 26.4,
+      "benchmark_cost_usd": 1.716703529,
+      "requests": 425,
+      "prompt_tokens": 90214,
+      "completion_tokens": 664633,
       "reasoning_tokens": 0,
-      "total_tokens": 1062180,
+      "total_tokens": 754847,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "SiliconFlow"
+      ]
+    },
+    {
+      "model_name": "inclusionai/ling-3.2-air",
+      "date_tested": "2026-12-01",
+      "overall_score": 26.25,
+      "benchmark_cost_usd": 0.447194,
+      "requests": 681,
+      "prompt_tokens": 284342,
+      "completion_tokens": 305023,
+      "reasoning_tokens": 0,
+      "total_tokens": 589365,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Featherless"
+      ]
+    },
+    {
+      "model_name": "anthropic/claude-haiku-4.5",
+      "date_tested": "2026-12-01",
+      "overall_score": 26.04,
+      "benchmark_cost_usd": 0.200079,
+      "requests": 569,
+      "prompt_tokens": 188309,
+      "completion_tokens": 2354,
+      "reasoning_tokens": 0,
+      "total_tokens": 190663,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Amazon Bedrock"
+      ]
+    },
+    {
+      "model_name": "deepseek/deepseek-v4-flash-0731",
+      "date_tested": "2026-12-01",
+      "overall_score": 25.4,
+      "benchmark_cost_usd": 0.050222368,
+      "requests": 427,
+      "prompt_tokens": 120976,
+      "completion_tokens": 118980,
+      "reasoning_tokens": 0,
+      "total_tokens": 239956,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Novita",
+        "SiliconFlow"
+      ]
+    },
+    {
+      "model_name": "cohere/command-a-plus",
+      "date_tested": "2026-12-01",
+      "overall_score": 25.0,
+      "benchmark_cost_usd": 1.1901768,
+      "requests": 623,
+      "prompt_tokens": 264486,
+      "completion_tokens": 740554,
+      "reasoning_tokens": 0,
+      "total_tokens": 1005040,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "Cohere"
+      ]
+    },
+    {
+      "model_name": "z-ai/glm-5.3",
+      "date_tested": "2026-12-01",
+      "overall_score": 24.89,
+      "benchmark_cost_usd": 0.3284412,
+      "requests": 426,
+      "prompt_tokens": 90545,
+      "completion_tokens": 38971,
+      "reasoning_tokens": 0,
+      "total_tokens": 129516,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "AkashML",
+        "BaseTen",
+        "Parasail"
+      ]
+    },
+    {
+      "model_name": "mistralai/mistral-small-2603",
+      "date_tested": "2026-12-01",
+      "overall_score": 21.93,
+      "benchmark_cost_usd": 0.033287265,
+      "requests": 580,
+      "prompt_tokens": 203877,
+      "completion_tokens": 3354,
+      "reasoning_tokens": 0,
+      "total_tokens": 207231,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
@@ -1002,216 +2069,43 @@
       ]
     },
     {
-      "model_name": "openai/gpt-5.6-luna",
-      "date_tested": "2026-07-09",
-      "overall_score": 88.24,
-      "benchmark_cost_usd": 0.72424475,
-      "requests": 575,
-      "prompt_tokens": 354014,
-      "completion_tokens": 52373,
+      "model_name": "tencent/hy3",
+      "date_tested": "2026-12-01",
+      "overall_score": 21.76,
+      "benchmark_cost_usd": 0.01311554,
+      "requests": 428,
+      "prompt_tokens": 90161,
+      "completion_tokens": 850,
       "reasoning_tokens": 0,
-      "total_tokens": 406387,
+      "total_tokens": 91011,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "GMICloud"
+      ]
+    },
+    {
+      "model_name": "openai/gpt-5.4-nano",
+      "date_tested": "2026-12-01",
+      "overall_score": 21.24,
+      "benchmark_cost_usd": 0.04338605,
+      "requests": 569,
+      "prompt_tokens": 199149,
+      "completion_tokens": 2845,
+      "reasoning_tokens": 0,
+      "total_tokens": 201994,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
       "providers": [
         "OpenAI"
-      ]
-    },
-    {
-      "model_name": "anthropic/claude-opus-4.5",
-      "date_tested": "2026-07-09",
-      "overall_score": 87.76,
-      "benchmark_cost_usd": 1.0126,
-      "requests": 575,
-      "prompt_tokens": 189904,
-      "completion_tokens": 2616,
-      "reasoning_tokens": 0,
-      "total_tokens": 192520,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Google"
-      ]
-    },
-    {
-      "model_name": "openai/o4-mini-high",
-      "date_tested": "2026-07-10",
-      "overall_score": 87.76,
-      "benchmark_cost_usd": 1.6243315,
-      "requests": 648,
-      "prompt_tokens": 246145,
-      "completion_tokens": 311182,
-      "reasoning_tokens": 0,
-      "total_tokens": 557327,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "OpenAI"
-      ]
-    },
-    {
-      "model_name": "stepfun/step-3.7-flash",
-      "date_tested": "2026-08-20",
-      "overall_score": 87.76,
-      "benchmark_cost_usd": 0.90100974,
-      "requests": 611,
-      "prompt_tokens": 219143,
-      "completion_tokens": 746390,
-      "reasoning_tokens": 0,
-      "total_tokens": 965533,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Novita",
-        "StepFun"
-      ]
-    },
-    {
-      "model_name": "anthropic/claude-sonnet-5",
-      "date_tested": "2026-07-09",
-      "overall_score": 87.53,
-      "benchmark_cost_usd": 0.626926,
-      "requests": 575,
-      "prompt_tokens": 290569,
-      "completion_tokens": 4702,
-      "reasoning_tokens": 0,
-      "total_tokens": 295271,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Azure",
-        "Google"
-      ]
-    },
-    {
-      "model_name": "sakana/fugu-max",
-      "date_tested": "2026-09-23",
-      "overall_score": 87.53,
-      "benchmark_cost_usd": 1.68641725,
-      "requests": 575,
-      "prompt_tokens": 602474,
-      "completion_tokens": 105591,
-      "reasoning_tokens": 0,
-      "total_tokens": 708065,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Sakana AI"
-      ]
-    },
-    {
-      "model_name": "inception/mercury-2.5",
-      "date_tested": "2026-09-23",
-      "overall_score": 87.06,
-      "benchmark_cost_usd": 0.04973008,
-      "requests": 425,
-      "prompt_tokens": 96517,
-      "completion_tokens": 305796,
-      "reasoning_tokens": 0,
-      "total_tokens": 402313,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Inception"
-      ]
-    },
-    {
-      "model_name": "nex-agi/nex-n2.5-pro",
-      "date_tested": "2026-09-23",
-      "overall_score": 87.06,
-      "benchmark_cost_usd": 0.04562937,
-      "requests": 583,
-      "prompt_tokens": 249301,
-      "completion_tokens": 113252,
-      "reasoning_tokens": 0,
-      "total_tokens": 362553,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Nex AGI"
-      ]
-    },
-    {
-      "model_name": "qwen/qwen3.5-122b-a10b",
-      "date_tested": "2026-07-09",
-      "overall_score": 87.06,
-      "benchmark_cost_usd": 1.95879,
-      "requests": 575,
-      "prompt_tokens": 194159,
-      "completion_tokens": 587852,
-      "reasoning_tokens": 0,
-      "total_tokens": 782011,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Novita"
-      ]
-    },
-    {
-      "model_name": "qwen/qwen3.5-flash-02-23",
-      "date_tested": "2026-07-09",
-      "overall_score": 87.06,
-      "benchmark_cost_usd": 0.284912355,
-      "requests": 577,
-      "prompt_tokens": 194335,
-      "completion_tokens": 1047233,
-      "reasoning_tokens": 0,
-      "total_tokens": 1241568,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Alibaba"
-      ]
-    },
-    {
-      "model_name": "xiaomi/mimo-v2.6-flash",
-      "date_tested": "2026-09-23",
-      "overall_score": 87.06,
-      "benchmark_cost_usd": 0.072272564,
-      "requests": 622,
-      "prompt_tokens": 222459,
-      "completion_tokens": 168290,
-      "reasoning_tokens": 0,
-      "total_tokens": 390749,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "DeepInfra",
-        "Xiaomi"
-      ]
-    },
-    {
-      "model_name": "google/gemini-3.1-flash-lite-preview",
-      "date_tested": "2026-07-09",
-      "overall_score": 86.82,
-      "benchmark_cost_usd": 0.07089825,
-      "requests": 578,
-      "prompt_tokens": 280119,
-      "completion_tokens": 579,
-      "reasoning_tokens": 0,
-      "total_tokens": 280698,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Google AI Studio"
       ]
     },
     {
       "model_name": "minimax/minimax-m2.5",
-      "date_tested": "2026-07-10",
-      "overall_score": 86.82,
+      "date_tested": "2026-12-01",
+      "overall_score": 20.57,
       "benchmark_cost_usd": 0.15445351,
       "requests": 449,
       "prompt_tokens": 97040,
@@ -1227,138 +2121,32 @@
       ]
     },
     {
-      "model_name": "openai/gpt-5-mini",
-      "date_tested": "2026-07-10",
-      "overall_score": 86.82,
-      "benchmark_cost_usd": 0.3836105,
-      "requests": 591,
-      "prompt_tokens": 166274,
-      "completion_tokens": 171021,
-      "reasoning_tokens": 0,
-      "total_tokens": 337295,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Azure",
-        "OpenAI"
-      ]
-    },
-    {
-      "model_name": "anthropic/claude-sonnet-4",
-      "date_tested": "2026-07-09",
-      "overall_score": 86.35,
-      "benchmark_cost_usd": 0.620784,
-      "requests": 576,
-      "prompt_tokens": 190118,
-      "completion_tokens": 3362,
-      "reasoning_tokens": 0,
-      "total_tokens": 193480,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Amazon Bedrock",
-        "Google"
-      ]
-    },
-    {
-      "model_name": "qwen/qwen3.8-27b",
-      "date_tested": "2026-08-20",
-      "overall_score": 86.35,
-      "benchmark_cost_usd": 1.0829216,
-      "requests": 587,
-      "prompt_tokens": 341888,
-      "completion_tokens": 290335,
-      "reasoning_tokens": 0,
-      "total_tokens": 632223,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "AkashML"
-      ]
-    },
-    {
-      "model_name": "openai/gpt-5.4",
-      "date_tested": "2026-07-09",
-      "overall_score": 85.65,
-      "benchmark_cost_usd": 0.43805,
-      "requests": 575,
-      "prompt_tokens": 157970,
-      "completion_tokens": 2875,
-      "reasoning_tokens": 0,
-      "total_tokens": 160845,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Azure",
-        "OpenAI"
-      ]
-    },
-    {
-      "model_name": "tencent/hy3",
-      "date_tested": "2026-07-10",
-      "overall_score": 85.41,
-      "benchmark_cost_usd": 0.01311554,
-      "requests": 428,
-      "prompt_tokens": 90161,
+      "model_name": "deepseek/deepseek-chat",
+      "date_tested": "2026-12-01",
+      "overall_score": 20.08,
+      "benchmark_cost_usd": 0.035495,
+      "requests": 425,
+      "prompt_tokens": 85975,
       "completion_tokens": 850,
       "reasoning_tokens": 0,
-      "total_tokens": 91011,
+      "total_tokens": 86825,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
       "providers": [
-        "GMICloud"
+        "Novita"
       ]
     },
     {
-      "model_name": "qwen/qwen3-max-thinking",
-      "date_tested": "2026-07-09",
-      "overall_score": 84.94,
-      "benchmark_cost_usd": 0.07311798,
-      "requests": 425,
-      "prompt_tokens": 91616,
-      "completion_tokens": 425,
-      "reasoning_tokens": 0,
-      "total_tokens": 92041,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Alibaba"
-      ]
-    },
-    {
-      "model_name": "anthropic/claude-sonnet-5.5",
-      "date_tested": "2026-10-16",
-      "overall_score": 84.47,
-      "benchmark_cost_usd": 0.893782,
-      "requests": 635,
-      "prompt_tokens": 314536,
-      "completion_tokens": 26471,
-      "reasoning_tokens": 0,
-      "total_tokens": 341007,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Claude Platform on AWS",
-        "Google"
-      ]
-    },
-    {
-      "model_name": "thinkingmachines/inkling-small",
-      "date_tested": "2026-07-31",
-      "overall_score": 84.0,
-      "benchmark_cost_usd": 0.285389284,
+      "model_name": "google/gemma-3-4b-it",
+      "date_tested": "2026-12-01",
+      "overall_score": 19.46,
+      "benchmark_cost_usd": 0.0082492,
       "requests": 576,
-      "prompt_tokens": 270321,
-      "completion_tokens": 102939,
+      "prompt_tokens": 162268,
+      "completion_tokens": 1358,
       "reasoning_tokens": 0,
-      "total_tokens": 373260,
+      "total_tokens": 163626,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
@@ -1367,43 +2155,9 @@
       ]
     },
     {
-      "model_name": "bytedance-seed/seed-1.6",
-      "date_tested": "2026-07-09",
-      "overall_score": 83.76,
-      "benchmark_cost_usd": 0.24934725,
-      "requests": 581,
-      "prompt_tokens": 182573,
-      "completion_tokens": 101852,
-      "reasoning_tokens": 0,
-      "total_tokens": 284425,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Seed"
-      ]
-    },
-    {
-      "model_name": "bytedance-seed/seed-2.0-lite",
-      "date_tested": "2026-07-09",
-      "overall_score": 83.76,
-      "benchmark_cost_usd": 0.18160925,
-      "requests": 575,
-      "prompt_tokens": 330685,
-      "completion_tokens": 49469,
-      "reasoning_tokens": 0,
-      "total_tokens": 380154,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Seed"
-      ]
-    },
-    {
       "model_name": "inclusionai/ling-3.0-flash",
-      "date_tested": "2026-08-06",
-      "overall_score": 83.76,
+      "date_tested": "2026-12-01",
+      "overall_score": 18.37,
       "benchmark_cost_usd": 0.03108166,
       "requests": 430,
       "prompt_tokens": 97408,
@@ -1418,62 +2172,43 @@
       ]
     },
     {
-      "model_name": "openai/gpt-4o",
-      "date_tested": "2026-07-09",
-      "overall_score": 82.59,
-      "benchmark_cost_usd": 0.4541875,
-      "requests": 575,
-      "prompt_tokens": 177811,
-      "completion_tokens": 966,
-      "reasoning_tokens": 0,
-      "total_tokens": 178777,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Azure",
-        "OpenAI"
-      ]
-    },
-    {
-      "model_name": "meta-llama/llama-4-maverick",
-      "date_tested": "2026-07-09",
-      "overall_score": 82.12,
-      "benchmark_cost_usd": 0.06238335,
-      "requests": 575,
-      "prompt_tokens": 212461,
-      "completion_tokens": 1489,
-      "reasoning_tokens": 0,
-      "total_tokens": 213950,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "DeepInfra",
-        "Parasail"
-      ]
-    },
-    {
-      "model_name": "openai/gpt-oss-120b",
-      "date_tested": "2026-07-09",
-      "overall_score": 82.12,
-      "benchmark_cost_usd": 0.05940345,
+      "model_name": "meta-llama/llama-3.1-70b-instruct",
+      "date_tested": "2026-12-01",
+      "overall_score": 18.14,
+      "benchmark_cost_usd": 0.0729664,
       "requests": 425,
-      "prompt_tokens": 111707,
-      "completion_tokens": 71079,
+      "prompt_tokens": 90276,
+      "completion_tokens": 932,
       "reasoning_tokens": 0,
-      "total_tokens": 182786,
+      "total_tokens": 91208,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
       "providers": [
-        "DeepInfra"
+        "WandB"
+      ]
+    },
+    {
+      "model_name": "upstage/solar-pro4",
+      "date_tested": "2026-12-01",
+      "overall_score": 18.0,
+      "benchmark_cost_usd": 0.0289047,
+      "requests": 420,
+      "prompt_tokens": 92965,
+      "completion_tokens": 846,
+      "reasoning_tokens": 0,
+      "total_tokens": 93811,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "KT"
       ]
     },
     {
       "model_name": "z-ai/glm-4.7-flash",
-      "date_tested": "2026-07-10",
-      "overall_score": 82.12,
+      "date_tested": "2026-12-01",
+      "overall_score": 17.58,
       "benchmark_cost_usd": 0.13068025,
       "requests": 500,
       "prompt_tokens": 100380,
@@ -1489,26 +2224,77 @@
       ]
     },
     {
-      "model_name": "deepseek/deepseek-chat",
-      "date_tested": "2026-07-09",
-      "overall_score": 81.18,
-      "benchmark_cost_usd": 0.035495,
-      "requests": 425,
-      "prompt_tokens": 85975,
-      "completion_tokens": 850,
+      "model_name": "nvidia/nemotron-3.5-lightning",
+      "date_tested": "2026-12-01",
+      "overall_score": 17.07,
+      "benchmark_cost_usd": 0.00579226,
+      "requests": 419,
+      "prompt_tokens": 94303,
+      "completion_tokens": 838,
       "reasoning_tokens": 0,
-      "total_tokens": 86825,
+      "total_tokens": 95141,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
       "providers": [
-        "Novita"
+        "DeepInfra"
+      ]
+    },
+    {
+      "model_name": "qwen/qwen3-32b",
+      "date_tested": "2026-12-01",
+      "overall_score": 16.83,
+      "benchmark_cost_usd": 0.01299806,
+      "requests": 419,
+      "prompt_tokens": 85987,
+      "completion_tokens": 1684,
+      "reasoning_tokens": 0,
+      "total_tokens": 87671,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "SiliconFlow"
+      ]
+    },
+    {
+      "model_name": "openai/gpt-oss-120b",
+      "date_tested": "2026-12-01",
+      "overall_score": 16.29,
+      "benchmark_cost_usd": 0.05940345,
+      "requests": 425,
+      "prompt_tokens": 111707,
+      "completion_tokens": 71079,
+      "reasoning_tokens": 0,
+      "total_tokens": 182786,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "DeepInfra"
+      ]
+    },
+    {
+      "model_name": "kt/midm-k-3.0-pro",
+      "date_tested": "2026-12-01",
+      "overall_score": 15.89,
+      "benchmark_cost_usd": 0.2825076,
+      "requests": 481,
+      "prompt_tokens": 185418,
+      "completion_tokens": 306780,
+      "reasoning_tokens": 0,
+      "total_tokens": 492198,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "image_tokens": 0,
+      "providers": [
+        "KT"
       ]
     },
     {
       "model_name": "nvidia/nemotron-3-nano-30b-a3b",
-      "date_tested": "2026-07-09",
-      "overall_score": 80.94,
+      "date_tested": "2026-12-01",
+      "overall_score": 15.78,
       "benchmark_cost_usd": 0.03533862,
       "requests": 440,
       "prompt_tokens": 99421,
@@ -1523,60 +2309,9 @@
       ]
     },
     {
-      "model_name": "inception/mercury-2",
-      "date_tested": "2026-07-09",
-      "overall_score": 80.71,
-      "benchmark_cost_usd": 0.07668045,
-      "requests": 427,
-      "prompt_tokens": 154602,
-      "completion_tokens": 80496,
-      "reasoning_tokens": 0,
-      "total_tokens": 235098,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Inception"
-      ]
-    },
-    {
-      "model_name": "qwen/qwen3-235b-a22b",
-      "date_tested": "2026-07-09",
-      "overall_score": 80.47,
-      "benchmark_cost_usd": 0.044593185,
-      "requests": 425,
-      "prompt_tokens": 89491,
-      "completion_tokens": 2129,
-      "reasoning_tokens": 0,
-      "total_tokens": 91620,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Alibaba"
-      ]
-    },
-    {
-      "model_name": "bytedance-seed/seed-2.0-mini",
-      "date_tested": "2026-07-09",
-      "overall_score": 78.82,
-      "benchmark_cost_usd": 0.1069209,
-      "requests": 575,
-      "prompt_tokens": 330685,
-      "completion_tokens": 184631,
-      "reasoning_tokens": 0,
-      "total_tokens": 515316,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Seed"
-      ]
-    },
-    {
       "model_name": "qwen/qwen3-coder-next",
-      "date_tested": "2026-07-09",
-      "overall_score": 78.59,
+      "date_tested": "2026-12-01",
+      "overall_score": 15.68,
       "benchmark_cost_usd": 0.01167392,
       "requests": 425,
       "prompt_tokens": 91616,
@@ -1591,162 +2326,27 @@
       ]
     },
     {
-      "model_name": "meta-llama/llama-3.1-70b-instruct",
-      "date_tested": "2026-07-09",
-      "overall_score": 77.65,
-      "benchmark_cost_usd": 0.0729664,
-      "requests": 425,
-      "prompt_tokens": 90276,
-      "completion_tokens": 932,
+      "model_name": "ibm-granite/granite-4.2-8b",
+      "date_tested": "2026-12-01",
+      "overall_score": 13.8,
+      "benchmark_cost_usd": 0.11475205,
+      "requests": 428,
+      "prompt_tokens": 97116,
+      "completion_tokens": 692581,
       "reasoning_tokens": 0,
-      "total_tokens": 91208,
+      "total_tokens": 789697,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
       "providers": [
-        "WandB"
-      ]
-    },
-    {
-      "model_name": "openai/gpt-oss-20b",
-      "date_tested": "2026-07-09",
-      "overall_score": 76.47,
-      "benchmark_cost_usd": 0.01732329,
-      "requests": 437,
-      "prompt_tokens": 114813,
-      "completion_tokens": 99135,
-      "reasoning_tokens": 0,
-      "total_tokens": 213948,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
+        "CoreWeave",
         "DeepInfra"
       ]
     },
     {
-      "model_name": "meta/muse-spark-1.1",
-      "date_tested": "2026-07-16",
-      "overall_score": 76.24,
-      "benchmark_cost_usd": 1.48963835,
-      "requests": 598,
-      "prompt_tokens": 306602,
-      "completion_tokens": 339069,
-      "reasoning_tokens": 0,
-      "total_tokens": 645671,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Meta"
-      ]
-    },
-    {
-      "model_name": "qwen/qwen3-8b",
-      "date_tested": "2026-07-10",
-      "overall_score": 75.29,
-      "benchmark_cost_usd": 0.143952887,
-      "requests": 425,
-      "prompt_tokens": 89491,
-      "completion_tokens": 293368,
-      "reasoning_tokens": 0,
-      "total_tokens": 382859,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Alibaba"
-      ]
-    },
-    {
-      "model_name": "meta-llama/llama-4-scout",
-      "date_tested": "2026-07-09",
-      "overall_score": 74.35,
-      "benchmark_cost_usd": 0.0389439,
-      "requests": 575,
-      "prompt_tokens": 212461,
-      "completion_tokens": 1188,
-      "reasoning_tokens": 0,
-      "total_tokens": 213649,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Novita"
-      ]
-    },
-    {
-      "model_name": "openai/gpt-4o-mini",
-      "date_tested": "2026-07-09",
-      "overall_score": 74.12,
-      "benchmark_cost_usd": 0.29993145,
-      "requests": 575,
-      "prompt_tokens": 1997243,
-      "completion_tokens": 575,
-      "reasoning_tokens": 0,
-      "total_tokens": 1997818,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "OpenAI"
-      ]
-    },
-    {
-      "model_name": "bytedance-seed/seed-1.6-flash",
-      "date_tested": "2026-07-09",
-      "overall_score": 73.88,
-      "benchmark_cost_usd": 0.065815275,
-      "requests": 575,
-      "prompt_tokens": 181681,
-      "completion_tokens": 173964,
-      "reasoning_tokens": 0,
-      "total_tokens": 355645,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Seed"
-      ]
-    },
-    {
-      "model_name": "google/gemma-3-27b-it",
-      "date_tested": "2026-07-09",
-      "overall_score": 73.65,
-      "benchmark_cost_usd": 0.019558192,
-      "requests": 575,
-      "prompt_tokens": 162168,
-      "completion_tokens": 1301,
-      "reasoning_tokens": 0,
-      "total_tokens": 163469,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Novita"
-      ]
-    },
-    {
-      "model_name": "qwen/qwen3-32b",
-      "date_tested": "2026-07-09",
-      "overall_score": 69.65,
-      "benchmark_cost_usd": 0.024089,
-      "requests": 475,
-      "prompt_tokens": 100559,
-      "completion_tokens": 46777,
-      "reasoning_tokens": 0,
-      "total_tokens": 147336,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Nebius"
-      ]
-    },
-    {
       "model_name": "upstage/solar-mini4",
-      "date_tested": "2026-09-23",
-      "overall_score": 69.41,
+      "date_tested": "2026-12-01",
+      "overall_score": 13.39,
       "benchmark_cost_usd": 0.00577425,
       "requests": 425,
       "prompt_tokens": 112085,
@@ -1761,60 +2361,26 @@
       ]
     },
     {
-      "model_name": "upstage/solar-pro-3",
-      "date_tested": "2026-07-09",
-      "overall_score": 66.12,
-      "benchmark_cost_usd": 0.00947568,
-      "requests": 427,
-      "prompt_tokens": 116520,
-      "completion_tokens": 2366,
+      "model_name": "openai/gpt-oss-20b",
+      "date_tested": "2026-12-01",
+      "overall_score": 13.21,
+      "benchmark_cost_usd": 0.01732329,
+      "requests": 437,
+      "prompt_tokens": 114813,
+      "completion_tokens": 99135,
       "reasoning_tokens": 0,
-      "total_tokens": 118886,
+      "total_tokens": 213948,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
       "providers": [
-        "Upstage"
-      ]
-    },
-    {
-      "model_name": "anthropic/claude-fable-5",
-      "date_tested": "2026-07-09",
-      "overall_score": 63.06,
-      "benchmark_cost_usd": 1.2196,
-      "requests": 425,
-      "prompt_tokens": 127800,
-      "completion_tokens": 7073,
-      "reasoning_tokens": 0,
-      "total_tokens": 134873,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "Anthropic"
-      ]
-    },
-    {
-      "model_name": "openai/gpt-3.5-turbo",
-      "date_tested": "2026-07-09",
-      "overall_score": 62.59,
-      "benchmark_cost_usd": 0.0455765,
-      "requests": 425,
-      "prompt_tokens": 89878,
-      "completion_tokens": 425,
-      "reasoning_tokens": 0,
-      "total_tokens": 90303,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": [
-        "OpenAI"
+        "DeepInfra"
       ]
     },
     {
       "model_name": "meta-llama/llama-3.1-8b-instruct",
-      "date_tested": "2026-07-09",
-      "overall_score": 56.24,
+      "date_tested": "2026-12-01",
+      "overall_score": 12.09,
       "benchmark_cost_usd": 0.00183952,
       "requests": 425,
       "prompt_tokens": 89851,
@@ -1829,70 +2395,54 @@
       ]
     },
     {
-      "model_name": "pratik/llama3-8b-dhenu-0.1",
-      "date_tested": "2026-07-09",
-      "overall_score": 54.82,
-      "benchmark_cost_usd": 0.0,
-      "requests": 426,
-      "prompt_tokens": 115179,
-      "completion_tokens": 852,
+      "model_name": "liquid/lfm-3-1.7b",
+      "date_tested": "2026-12-01",
+      "overall_score": 9.65,
+      "benchmark_cost_usd": 0.10729444,
+      "requests": 495,
+      "prompt_tokens": 109321,
+      "completion_tokens": 493435,
       "reasoning_tokens": 0,
-      "total_tokens": 116031,
-      "cached_tokens": 0,
-      "cache_write_tokens": 0,
-      "image_tokens": 0,
-      "providers": []
-    },
-    {
-      "model_name": "google/gemma-3-4b-it",
-      "date_tested": "2026-07-09",
-      "overall_score": 50.59,
-      "benchmark_cost_usd": 0.0082492,
-      "requests": 576,
-      "prompt_tokens": 162268,
-      "completion_tokens": 1358,
-      "reasoning_tokens": 0,
-      "total_tokens": 163626,
+      "total_tokens": 602756,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
       "providers": [
-        "DeepInfra"
+        "Liquid"
       ]
     },
     {
-      "model_name": "google/gemini-3-flash-preview",
-      "date_tested": "2026-07-09",
-      "overall_score": 49.41,
-      "benchmark_cost_usd": 0.1479115,
-      "requests": 779,
-      "prompt_tokens": 319842,
-      "completion_tokens": 3073,
+      "model_name": "inclusionai/ling-3.1-flash",
+      "date_tested": "2026-12-01",
+      "overall_score": 9.44,
+      "benchmark_cost_usd": 0.04556922,
+      "requests": 435,
+      "prompt_tokens": 98639,
+      "completion_tokens": 178303,
       "reasoning_tokens": 0,
-      "total_tokens": 322915,
+      "total_tokens": 276942,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
       "providers": [
-        "Google",
-        "Google AI Studio"
+        "Ant Digital"
       ]
     },
     {
-      "model_name": "minimax/minimax-m2-her",
-      "date_tested": "2026-07-09",
-      "overall_score": 20.24,
-      "benchmark_cost_usd": 0.5223594,
-      "requests": 712,
-      "prompt_tokens": 264482,
-      "completion_tokens": 369179,
+      "model_name": "rekaai/reka-edge",
+      "date_tested": "2026-12-01",
+      "overall_score": 9.35,
+      "benchmark_cost_usd": 0.0134048,
+      "requests": 569,
+      "prompt_tokens": 132333,
+      "completion_tokens": 1715,
       "reasoning_tokens": 0,
-      "total_tokens": 633661,
+      "total_tokens": 134048,
       "cached_tokens": 0,
       "cache_write_tokens": 0,
       "image_tokens": 0,
       "providers": [
-        "Minimax"
+        "Reka"
       ]
     }
   ]
